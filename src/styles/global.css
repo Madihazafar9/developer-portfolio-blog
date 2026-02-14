@@ -1,0 +1,9 @@
+/* Tailwind CSS v4 compatible */
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+/* Global styles */
+body {
+  background-color: #020617; /* slate-950 */
+  color: #f8fafc;           /* slate-50 */
+}
